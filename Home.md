@@ -9,3 +9,6 @@ luv
 finn ⚡️
 
 p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
+
+
+use the pages directory on the right to navigate through the pages which are sorted by task type
