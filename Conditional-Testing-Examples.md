@@ -1,23 +1,19 @@
 ## Left or Right
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/uoXHjpQ-T)
 
 ## State Machine 1
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/jM0ZcfJ1Y)
 
 ## Billiard Ball
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/rqI66jNa1)
 
 ## State Machine 2
-- Finn Weaver - Link
 
 ## One Person Pong
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/cCt33V2zt)
 
 ## State Machine 3
-- Finn Weaver - Link
 
 ## Choose your Own Adventure
-- Finn Weaver - Link
 
 ## State Machine 4
-- Finn Weaver - Link
