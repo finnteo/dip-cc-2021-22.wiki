@@ -1,23 +1,18 @@
 ## Color Observation
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/BNIvMmiXs)
 
 ## Threshold of Perception
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/fPffPyofs)
 
 ## Overlapping Color
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/6eK2McM8m)
 
 ## Interactive Complement
-- Finn Weaver - Link
 
 ## Constructing Gradients
-- Finn Weaver - Link
 
 ## Accented Palette
-- Finn Weaver - Link
 
 ## Color Wheel
-- Finn Weaver - Link
 
 ## Split Complements
-- Finn Weaver - Link
