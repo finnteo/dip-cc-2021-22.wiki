@@ -11,13 +11,11 @@ finn ⚡️
 p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 
 
-_use the pages directory on the right to navigate through the pages which are sorted by task type_
-
 ## Example Pages
 
 ### [Colour Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Colour-Examples)
 ### [Graphic Elements](https://github.com/finnteo/dip-cc-2021-22/wiki/Graphic-Elements-Examples)
-### [Conditional Testing](https://github.com/finnteo/dip-cc-2021-22/wiki/Conditional-Testing-Examples)
+### [Conditional Testing](https://github.com/finnteo/dip-cc-2021-22/wiki/Conditional-Testing-Examples) 
 ### [Iteration Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Iteration-Examples)
 
 ### [Images of the Tasks](https://github.com/finnteo/dip-cc-2021-22/wiki/Tasks)
