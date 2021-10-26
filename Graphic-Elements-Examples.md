@@ -1,23 +1,19 @@
 ## One with Everything
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/vAFx6FkZq)
 
 ## Coding Mondrian
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/wcsGm5uto)
 
 ## Quadrilateral Zoo
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/At3QC1ZI6)
 
 ## Coding Stadia II
-- Finn Weaver - Link
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/IjA8fRe2Z)
 
 ## Draw Your Initials
-- Finn Weaver - Link
 
 ## Draw, Then Code
-- Finn Weaver - Link
 
 ## Braille Tool
-- Finn Weaver - Link
 
 ## Kaleidoscope
-- Finn Weaver - Link
