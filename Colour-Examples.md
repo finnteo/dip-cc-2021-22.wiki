@@ -8,8 +8,10 @@
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/6eK2McM8m)
 
 ## Interactive Complement
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/dTPuVUxTf)
 
 ## Constructing Gradients
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/X-hdNTI8Z)
 
 ## Accented Palette
 
