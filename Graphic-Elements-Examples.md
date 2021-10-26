@@ -1,3 +1,6 @@
+hey! just a psa please make sure you link the 'Edit' link from p5.js
+hmu on slack if you need any help formatting (finn weaver)
+
 ## One with Everything
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/vAFx6FkZq)
 
