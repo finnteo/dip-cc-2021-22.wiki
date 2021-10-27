@@ -8,6 +8,7 @@
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/ehWFBJl-X)
 
 ## Lines to the Cursor
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/5htCN8fdh)
 
 ## String Art Challenge
 
