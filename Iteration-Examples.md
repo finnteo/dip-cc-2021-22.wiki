@@ -5,6 +5,7 @@
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/DVLbZeJq7)
 
 ## Transitioning Rectangles
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/ehWFBJl-X)
 
 ## Lines to the Cursor
 
