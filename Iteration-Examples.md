@@ -11,6 +11,7 @@
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/5htCN8fdh)
 
 ## String Art Challenge
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/gf-Z0lc8p)
 
 ## Color-BAr Gradient
 
