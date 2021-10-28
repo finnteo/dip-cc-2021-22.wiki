@@ -19,5 +19,3 @@ p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 ### [Iteration Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Iteration-Examples)
 
 ### [Images of the Tasks](https://github.com/finnteo/dip-cc-2021-22/wiki/Tasks)
-
-im able to edit it (celune)
