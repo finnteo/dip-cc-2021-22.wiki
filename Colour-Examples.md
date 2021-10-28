@@ -12,6 +12,7 @@ hmu on slack if you need any help formatting (finn weaver)
 
 ## Interactive Complement
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/dTPuVUxTf)
+- April Chu - [Link](https://editor.p5js.org/aprlc/sketches/Q5mHZr6Bs)
 
 ## Constructing Gradients
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/X-hdNTI8Z)
