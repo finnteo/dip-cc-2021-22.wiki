@@ -6,6 +6,7 @@ hmu on slack if you need any help formatting (finn weaver)
 
 ## Coding Mondrian
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/wcsGm5uto)
+- April Chu - [Link](https://editor.p5js.org/aprlc/sketches/bO-B1S11t)
 
 ## Quadrilateral Zoo
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/At3QC1ZI6)
