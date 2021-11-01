@@ -14,6 +14,7 @@
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/gf-Z0lc8p)
 
 ## Color-Bar Gradient
+- Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/4g0_P4Xts)
 
 ## Midi-Calendar
 
