@@ -17,8 +17,8 @@ p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 ### [Graphic Elements](https://github.com/finnteo/dip-cc-2021-22/wiki/Graphic-Elements-Examples)
 ### [Conditional Testing](https://github.com/finnteo/dip-cc-2021-22/wiki/Conditional-Testing-Examples) 
 ### [Iteration Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Iteration-Examples)  
-
-
+### [Array Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Array-Examples)
+### [Unpredictability Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Unpredictability-Examples)
 ***
 
 ### [Images of the Tasks](https://github.com/finnteo/dip-cc-2021-22/wiki/Tasks)  
