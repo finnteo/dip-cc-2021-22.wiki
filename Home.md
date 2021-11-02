@@ -19,4 +19,4 @@ p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 ### [Iteration Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Iteration-Examples) 
 
 ### [Images of the Tasks](https://github.com/finnteo/dip-cc-2021-22/wiki/Tasks) 
-### [Last Year's Wiki] (https://github.com/rociorey/cci-2020/wiki)
+### [Last Year's Wiki](https://github.com/rociorey/cci-2020/wiki)
