@@ -23,3 +23,7 @@ p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 
 ### [Images of the Tasks](https://github.com/finnteo/dip-cc-2021-22/wiki/Tasks)  
 ### [Last Year's Wiki](https://github.com/rociorey/cci-2020/wiki)
+
+## The Coding Train
+
+### [7. Arrays](https://github.com/finnteo/dip-cc-2021-22/wiki/The-Coding-Train)
