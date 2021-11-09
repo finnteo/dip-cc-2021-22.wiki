@@ -13,6 +13,8 @@ p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 
 ## Example Pages
 
+### [Coding As A Creative Medium GitHub](https://github.com/CodeAsCreativeMedium/exercises) 
+
 ### [Colour Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Colour-Examples)
 ### [Graphic Elements](https://github.com/finnteo/dip-cc-2021-22/wiki/Graphic-Elements-Examples)
 ### [Conditional Testing](https://github.com/finnteo/dip-cc-2021-22/wiki/Conditional-Testing-Examples) 
@@ -24,7 +26,7 @@ p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 ### [Images of the Tasks](https://github.com/finnteo/dip-cc-2021-22/wiki/Tasks)  
 ### [Last Year's Wiki](https://github.com/rociorey/cci-2020/wiki)
 
-
+***
 ## The Coding Train
 (should this be in another section or is here fine? celune 🪄)
 ### [7. Arrays](https://github.com/finnteo/dip-cc-2021-22/wiki/The-Coding-Train)
