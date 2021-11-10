@@ -14,4 +14,4 @@ p.s. if anyone wants a pdf of the whole book message me on slack (finn weaver)
 
 ### [Last Year's Wiki](https://github.com/rociorey/cci-2020/wiki)
 ### [Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Examples-from-Code-As-Creative-Medium)
-### The Coding Train
+### [The Coding Train](https://github.com/finnteo/dip-cc-2021-22/wiki/The-Coding-Train)
