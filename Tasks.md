@@ -10,5 +10,10 @@
 ### Iteration
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/81febbb6-cd80-4f7a-8059-bf16a64fbc74/Iteration.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211026%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211026T103815Z&X-Amz-Expires=86400&X-Amz-Signature=899df60593fde38b6436f46798647c12e7899a72dab4d9c9c2e318140f045d7e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Iteration.png%22)
 
+### Arrays
+![](https://ibb.co/album/3fG2yJ)
+
+### Unpredictability
+![](https://ibb.co/album/3fG2yJ)
+
 ### Time and Interaction
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f0d1071c-23a1-41e3-b760-bda153544627/Time_and_Interactivity.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211110T174649Z&X-Amz-Expires=86400&X-Amz-Signature=79aab8be3723005046665849cb1f6a0bcdf028e2c1230c4c09e28962326320be&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Time%2520and%2520Interactivity.png%22)
