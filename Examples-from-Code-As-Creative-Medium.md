@@ -1,4 +1,5 @@
 ### [Coding As A Creative Medium GitHub](https://github.com/CodeAsCreativeMedium/exercises) 
+### [Images of the Tasks](https://github.com/finnteo/dip-cc-2021-22/wiki/Tasks)  
 
 ***
 
