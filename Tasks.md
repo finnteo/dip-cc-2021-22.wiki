@@ -18,3 +18,7 @@
 
 ### Time and Interaction
 ![](https://i.postimg.cc/Xvhjqwm7/Time-and-Interactivity.png)
+
+### Text and Language
+![](https://i.postimg.cc/TYW81S2L/Text-and-Language.png)
+![](https://i.postimg.cc/3rq5K7hQ/Text-and-Language-2.png)
