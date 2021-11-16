@@ -10,3 +10,4 @@
 ### [Array Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Array-Examples)
 ### [Unpredictability Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Unpredictability-Examples)
 ### [Time and Interactivity ](https://github.com/finnteo/dip-cc-2021-22/wiki/Time-and-Interactivity)
+### [Text and Language](https://github.com/finnteo/dip-cc-2021-22/wiki/Text-and-Language-Examples)
