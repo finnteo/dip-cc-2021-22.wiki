@@ -3,7 +3,7 @@
 - Finn Weaver - [Link](https://editor.p5js.org/finnweaver/sketches/it4XxdQOv)
 - Maria Bernal - [Link](https://editor.p5js.org/maria-bernal/sketches/COPxrhT0f)
 ## Abstract Typewriter
-Anastasia P [Link](https://editor.p5js.org/a-nastasia/full/QhsccEs-j)
+- Anastasia P [Link](https://editor.p5js.org/a-nastasia/full/QhsccEs-j)
 ## Fuse (or Progress Bar)
 - Anastasia P [Link](https://editor.p5js.org/a-nastasia/full/2QAnoRCyr)
 ## Easing: Filtering a Variable
