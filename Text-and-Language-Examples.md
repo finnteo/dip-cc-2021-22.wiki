@@ -1,6 +1,6 @@
 ## String Search
 - Anastasia P: haven't worked out how to retype text but [Link](https://editor.p5js.org/a-nastasia/sketches/nnol0GJ2J)
-## Average Work Length
+## Average Word Length
 ## Nonsense Words
 ## Sorting Words
 ## Letter Frequency
