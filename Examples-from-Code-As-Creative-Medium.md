@@ -3,12 +3,13 @@
 
 ***
 
-### [Colour Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Colour-Examples)
-### [Graphic Elements](https://github.com/finnteo/dip-cc-2021-22/wiki/Graphic-Elements-Examples)
+### [Colour](https://github.com/finnteo/dip-cc-2021-22/wiki/Colour-Examples)
+### [Graphic](https://github.com/finnteo/dip-cc-2021-22/wiki/Graphic-Elements-Examples)
 ### [Conditional Testing](https://github.com/finnteo/dip-cc-2021-22/wiki/Conditional-Testing-Examples) 
-### [Iteration Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Iteration-Examples)  
-### [Array Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Array-Examples)
-### [Unpredictability Examples](https://github.com/finnteo/dip-cc-2021-22/wiki/Unpredictability-Examples)
+### [Iteration](https://github.com/finnteo/dip-cc-2021-22/wiki/Iteration-Examples)  
+### [Array](https://github.com/finnteo/dip-cc-2021-22/wiki/Array-Examples)
+### [Unpredictability](https://github.com/finnteo/dip-cc-2021-22/wiki/Unpredictability-Examples)
 ### [Time and Interactivity ](https://github.com/finnteo/dip-cc-2021-22/wiki/Time-and-Interactivity)
 ### [Text and Language](https://github.com/finnteo/dip-cc-2021-22/wiki/Text-and-Language-Examples)
 ### [Simulation](https://github.com/finnteo/dip-cc-2021-22/wiki/Simulation)
+### [Image ](https://github.com/finnteo/dip-cc-2021-22/wiki/Image)
