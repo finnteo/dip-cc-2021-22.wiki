@@ -5,6 +5,7 @@
 - Gil Sherman - [Link](editor.p5js.org/SneakRun/sketches/6oPf3sw76)
 ## Roll the Dice
 ## Drunk Walk: Brownian Motion
+- Joels example - [Link](https://editor.p5js.org/jgl/sketches/N15LInXlp)
 ## Exquisite Corpse Machine
 ## Drunk Walk 2: Random Lattice Walk
 ## Intermittent Events
