@@ -6,6 +6,7 @@
 ## Roll the Dice
 ## Drunk Walk: Brownian Motion
 - Joels example - [Link](https://editor.p5js.org/jgl/sketches/N15LInXlp)
+- Joel's Crazy Mouse Remix - [Link](https://editor.p5js.org/jgl/sketches/cUlX84k9P)
 ## Exquisite Corpse Machine
 ## Drunk Walk 2: Random Lattice Walk
 ## Intermittent Events
