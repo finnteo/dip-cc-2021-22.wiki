@@ -22,3 +22,6 @@
 ### Text and Language
 ![](https://i.postimg.cc/TYW81S2L/Text-and-Language.png)
 ![](https://i.postimg.cc/3rq5K7hQ/Text-and-Language-2.png)
+
+### Simulation 
+![](https://i.postimg.cc/XYk8VjnG/Simulation.png)
